@@ -1,0 +1,7 @@
+<suite name="AppiumSuite">
+    <test name="EcommerceTests">
+        <classes>
+            <class name="android.appium.ecommercetcexe"/>
+        </classes>
+    </test>
+</suite>
