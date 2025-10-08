@@ -38,5 +38,8 @@ public class ecommercetcexe extends Basecls {   // <--- rename
             "com.androidsample.generalstore:id/toolbar_title")), "text", "Cart"));
         String lastproduct = driver.findElement(By.id("com.androidsample.generalstore:id/productName")).getText();
         Assert.assertEquals(lastproduct, "Jordan 6 Rings");
+        System.out.println("git learning1");
+        System.out.println("git learnin2");
+        System.out.println("git learning3");
     }
 }
