@@ -27,6 +27,8 @@ public class AppiumBasics extends Basecls {
         driver.findElement(By.id("android:id/edit")).click();
         String title=driver.findElement(By.id("android:id/alertTitle")).getText();
         Assert.assertEquals(title, "WiFi settings");
+        System.out.println("gitlearning1");
+        System.out.println("gitlearning2");
       
     }
 }
