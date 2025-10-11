@@ -31,5 +31,7 @@ public class AppiumBasics extends Basecls {
         System.out.println("gitlearning2");
         System.out.println("gitlearning3");
         System.out.println("gitlearning4");
+        System.out.println("gitlearning5");
+        System.out.println("gitlearning6");
     }
 }
