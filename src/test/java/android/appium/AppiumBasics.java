@@ -29,6 +29,12 @@ public class AppiumBasics extends Basecls {
         Assert.assertEquals(title, "WiFi settings");
         System.out.println("gitlearning1+");
         System.out.println("gitlearning2+");
+        System.out.println("gitlearning3+");
+        System.out.println("gitlearning4+");
+        System.out.println("gitlearning5+");
+        System.out.println("gitlearning6+");
+        System.out.println("gitlearning7+");
+        System.out.println("gitlearning8+");
         
     }
 }
